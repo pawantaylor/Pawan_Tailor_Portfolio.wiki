@@ -31,22 +31,26 @@ Most recently, at **Signzy**, I successfully updated API documentation to meet i
 ## Achievements
 
 **Signzy:** Successfully updated and standardized API documentation, enhancing developer usability.
+
 **Sirion:** Maintained and enhanced product documentation, improving overall product usability and customer satisfaction.
+
 **VuNet Systems:** Developed comprehensive user guides and marketing materials, contributing to successful product launches and user adoption.
+
 **Blocktoro:** Supervised a team of writers, ensuring high-quality content and supporting company growth.
 
 
 ## Education and Certifications
 
-M. Tech in CS, SVNIT, 2018
-BE in EC, GEC Surat, 2016
+**M. Tech in CS, SVNIT, 2018**
+
+**BE in EC, GEC Surat, 2016**
 
 ### Certifications:
 
-Technical Writing: How to Write Software Documentation
+**Technical Writing:** How to Write Software Documentation
 
-Graphic Design Mastery: AI, Photoshop, Illustrator, InDesign
+**Graphic Design Mastery:** AI, Photoshop, Illustrator, InDesign
 
-API Documentation: Best Practices to Write API Documentation
+**API Documentation:** Best Practices to Write API Documentation
 
 I am passionate about creating documentation that not only provides clear instructions but also enhances the user experience. My technical background, combined with my writing skills, allows me to bridge the gap between complex technical information and the end-users who need to understand it.
