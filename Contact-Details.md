@@ -1,5 +1,8 @@
-Mobile: +918530074250
+## Mobile: 
++918530074250
 
-Email: pawantaylor18@gmail.com
+## Email: 
+pawantaylor18@gmail.com
 
-LinkedIn: https://www.linkedin.com/in/pawan-tailor/
+## LinkedIn: 
+https://www.linkedin.com/in/pawan-tailor/
